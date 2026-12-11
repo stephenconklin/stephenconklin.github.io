@@ -1,4 +1,5 @@
 import type { ImageMetadata } from 'astro';
+import bearsEars from '../assets/maps/bears-ears-national-monument.jpg';
 import dragonBravo from '../assets/maps/dragon-bravo-fire.jpg';
 import mandalay from '../assets/maps/mandalay-earthquake.jpg';
 import dirtyDevilRegional from '../assets/maps/dirty-devil-confluence-regional.jpg';
@@ -30,6 +31,18 @@ export type GalleryMap = {
 };
 
 export const gallery: GalleryMap[] = [
+  {
+    id: 'bears-ears-national-monument',
+    title: 'Bears Ears National Monument',
+    subtitle: 'San Juan County, Utah, 2026',
+    story:
+      'Bears Ears National Monument has been redrawn three times since it was designated in 2016: cut to 926 km² in 2017, restored to its original 5,982 km² in 2021, and cut again to 490 km² in 2026, 8% of the original. Three panels compare land cover, terrain and land management, and climate across all three boundaries. A statistics table shows what each boundary holds: the 2026 monument keeps 59 of the original 76 land cover types, on slightly higher, cooler, and wetter ground. An elevation profile runs from Lake Powell past the Bears Ears buttes to Abajo Peak.',
+    context: 'Fort Lewis College · 2026',
+    highlights: ['LANDFIRE land cover', 'USGS 3DEP terrain', 'PRISM 30-year climate normals', 'Zonal statistics', 'Elevation profile'],
+    src: bearsEars,
+    full: 'bears-ears-national-monument.jpg',
+    alt: '36 by 24 inch three-panel map of Bears Ears National Monument in San Juan County, Utah, comparing its 2016 and 2021, 2017, and 2026 boundaries: land cover dominated by pinyon-juniper woodland and desert shrubland; shaded terrain with National Park Service, Forest Service, tribal, and wilderness lands; and mean annual temperature and precipitation, from warm, dry canyons near Lake Powell to the cool, wet Abajo Mountains. Below are a table of area, elevation, slope, land cover, and climate for each boundary, outlines of the three boundaries, and an elevation profile from Lake Powell to Abajo Peak',
+  },
   {
     id: 'yosemite-valley-lidar',
     title: 'Yosemite Valley',

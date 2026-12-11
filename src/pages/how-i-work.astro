@@ -19,6 +19,8 @@ const columns: { title: string; note: string; nodes: Node[] }[] = [
     title: 'Data',
     note: 'What comes in',
     nodes: [
+      { id: 'whales', label: 'Right whale density & sightings', sub: 'Duke model, OBIS-SEAMAP, iNaturalist', to: ['t-rw'] },
+      { id: 'ocean', label: 'Vessel, fishing & ocean data', sub: 'AIS, fishing footprints, wind leases, GLORYS12', to: ['t-rw'] },
       { id: 'hls', label: 'NASA HLS v2.0', sub: 'Landsat 8/9 + Sentinel-2, 30 m', to: ['t-hls', 't-fire'] },
       { id: 'naip', label: 'NAIP aerial imagery', sub: 'USGS M2M API', to: ['t-naip'] },
       { id: 'landsat', label: 'Landsat & Sentinel-2', sub: 'Planetary Computer, 1982–', to: ['t-fire', 't-maps'] },
@@ -35,6 +37,7 @@ const columns: { title: string; note: string; nodes: Node[] }[] = [
     title: 'Tools I build',
     note: 'Pipelines, plugins, apps, maps',
     nodes: [
+      { id: 't-rw', label: 'Right Whale Exposure Explorer', sub: 'QGIS/GDAL pipeline, PostGIS, MapLibre', project: 'rightwhale-exposure-explorer', to: ['o-rw-dash', 'o-rw-data'] },
       { id: 't-hls', label: 'HLS VI Pipeline', project: 'hls-vi-pipeline', to: ['t-pheno', 't-pa', 'o-mosaics'] },
       { id: 't-pheno', label: 'VI Phenology', project: 'vi-phenology', to: ['t-explorer', 'o-cubes'] },
       { id: 't-explorer', label: 'BioSCape Phenology Explorer', project: 'bioscape-phenology-explorer', to: ['o-dash'] },
@@ -53,6 +56,8 @@ const columns: { title: string; note: string; nodes: Node[] }[] = [
     title: 'Products',
     note: 'What comes out',
     nodes: [
+      { id: 'o-rw-dash', label: 'Live exposure dashboard', sub: 'Area summaries, reports & downloads', to: ['u-marine', 'u-public'] },
+      { id: 'o-rw-data', label: 'Open data catalog', sub: 'COGs, STAC, GeoParquet, PMTiles', to: ['u-marine', 'u-carto'] },
       { id: 'o-mosaics', label: 'VI mosaics & seasonal stacks', to: ['u-bio', 'u-scipe'] },
       { id: 'o-cubes', label: 'NetCDF phenology datacubes', sub: 'Used as model inputs for the BioSCape project', to: ['u-bio'] },
       { id: 'o-dash', label: 'Live phenology dashboard', sub: 'On the NSF Jetstream2 research cloud', to: ['u-bio'] },
@@ -69,6 +74,7 @@ const columns: { title: string; note: string; nodes: Node[] }[] = [
     title: 'People',
     note: 'Who it’s for',
     nodes: [
+      { id: 'u-marine', label: 'Marine scientists & resource managers', to: [] },
       { id: 'u-bio', label: 'NASA BioSCape scientists', sub: 'Via Dr. Fisher and the GCE-SCIPE program at UMCES', to: [] },
       { id: 'u-scipe', label: 'UMCES & GCE-SCIPE researchers', to: [] },
       { id: 'u-pa', label: 'Ecologists mapping forest understory', to: [] },
@@ -108,12 +114,13 @@ const habits = [
   },
   {
     title: 'Check it against a reference',
-    text: 'The Wildfire toolkit is tested against published data: given MTBS’s own images, perimeters, and thresholds, it reproduces the federal burn-severity classes with a mean Cohen’s kappa of 0.775 across 17 fires. Every satellite scene is calibrated from its own metadata. PRISM storm totals are compared with what was measured on the ground: 88 rain gauges (PRISM within 4%, r = 0.96), streamflow at every USGS gauge in the basin, and snowpack at SNOTEL stations. The storm volume is reported as a range, not a single number.',
+    text: 'The Wildfire toolkit is tested against published data: given MTBS’s own images, perimeters, and thresholds, it reproduces the federal burn-severity classes with a mean Cohen’s kappa of 0.775 across 17 fires. Every satellite scene is calibrated from its own metadata. PRISM storm totals are compared with what was measured on the ground: 88 rain gauges (PRISM within 4%, r = 0.96), streamflow at every USGS gauge in the basin, and snowpack at SNOTEL stations. The storm volume is reported as a range, not a single number. Every step of the Right Whale pipeline can be rerun in a verification mode and compared with its published outputs, and its area analysis is tested against independent GDAL and SQL calculations.',
     img: fireSeverity,
     alt: 'Burn severity classes for the Dragon Bravo Fire produced by the Wildfire Analysis Toolkit',
     links: [
       { label: 'Wildfire Analysis Toolkit', href: '/projects/qgis-wildfire-analysis-toolkit/' },
       { label: 'PRISM Storm Analysis', href: '/projects/prism-storm-analysis/' },
+      { label: 'Right Whale Exposure Explorer', href: '/projects/rightwhale-exposure-explorer/' },
     ],
   },
   {

@@ -18,6 +18,12 @@ export const SKILL_KEYS = Object.keys(SKILLS) as [SkillKey, ...SkillKey[]];
 
 // Project groups, in display order.
 export const GROUPS = {
+  independent: {
+    title: 'Independent research',
+    short: 'Independent research',
+    blurb:
+      'Analyses I design and build on my own from public scientific data, from download to a live web app. The North Atlantic Right Whale Exposure Explorer maps where right whales overlap ship traffic, fishing gear, and offshore wind leases, month by month, along the U.S. East Coast and into Canadian waters.',
+  },
   umces: {
     title: 'Research with GCE-SCIPE, UMCES',
     short: 'Research',

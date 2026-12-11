@@ -19,7 +19,7 @@ export const services = [
   },
   {
     title: 'Web maps & dashboards',
-    text: 'MapLibre and Plotly Dash apps for exploring rasters, time series, and 3D survey data in a browser.',
+    text: 'MapLibre and Plotly Dash apps, backed by PostGIS and FastAPI, for exploring rasters, time series, and 3D survey data in a browser.',
   },
   {
     title: 'Maps & cartography',
@@ -51,4 +51,4 @@ export const flagship = [
 ];
 
 export const shortBio =
-  'Based in Durango, Colorado, I’m a Research Collaborator with G. Burch Fisher, Ph.D., an Associate Research Scientist with the National Science Foundation–funded GCE-SCIPE program at the University of Maryland Center for Environmental Science. Most recently, I’ve built remote sensing tools and a dashboard for BioSCape, a NASA-funded biodiversity project in South Africa. Before GIS I spent over two decades building web and data systems and worked as a field technician in the San Juan Mountains.';
+  'Based in Durango, Colorado, I’m a Research Collaborator with G. Burch Fisher, Ph.D., an Associate Research Scientist with the National Science Foundation–funded GCE-SCIPE program at the University of Maryland Center for Environmental Science. Most recently, I’ve built the North Atlantic Right Whale Exposure Explorer, an independent analysis and live dashboard of where right whales overlap ship traffic, fishing gear, and wind leases, and remote sensing tools and a dashboard for BioSCape, a NASA-funded biodiversity project in South Africa. Before GIS I spent over two decades building web and data systems and worked as a field technician in the San Juan Mountains.';

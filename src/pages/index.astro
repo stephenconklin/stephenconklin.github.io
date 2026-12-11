@@ -16,6 +16,10 @@ import { roads as dgoRoads, streams as dgoStreams, water as dgoWater } from '../
 import headshot from '../assets/profile/portrait-canyon.jpg';
 import phenologyCurve from '../assets/projects/bioscape-phenology-explorer/phenology-curve.png';
 import dashboardApp from '../assets/projects/bioscape-phenology-explorer/app-overview.jpg';
+import rwHabitat from '../assets/projects/rightwhale-exposure-explorer/fig1-range-habitat.jpg';
+import rwSpeedZones from '../assets/projects/rightwhale-exposure-explorer/fig5-speed-zones-risk.jpg';
+import rwLifecycle from '../assets/projects/rightwhale-exposure-explorer/data-lifecycle.jpg';
+import rwArea from '../assets/projects/rightwhale-exposure-explorer/app-area.jpg';
 
 const projects = await getProjects();
 const by = Object.fromEntries(projects.map((p) => [p.id, p]));
@@ -26,10 +30,10 @@ const work = flagship.map((f) => ({ ...f, p: by[f.id] }));
 
 // Project images around the ring, clockwise from the portrait at 12 o'clock. Any number spaces out evenly.
 const ringIds = [
+  'rightwhale-exposure-explorer',
   'bioscape-phenology-explorer',
   'dolores-river-change-detection',
   'qgis-wildfire-analysis-toolkit',
-  'prism-storm-analysis',
   'qgis-stacked-terrain-builder',
   'yosemite-valley-lidar',
 ];
@@ -37,6 +41,47 @@ const ring = ringIds.map((id, i) => {
   const a = ((i + 1) * 2 * Math.PI) / (ringIds.length + 1);
   return { p: by[id], x: 50 + 38 * Math.sin(a), y: 50 - 38 * Math.cos(a) };
 });
+
+// The Right Whale Exposure Explorer in four phases, each with a real image from the work.
+const RW = 'https://rightwhale.conklingeospatial.com';
+const rwSteps = [
+  {
+    phase: 'Public data',
+    title: 'Whales, ships, gear, and water',
+    text: 'Monthly right whale density from the Duke University model, 2025 U.S. and Canadian AIS vessel traffic, NOAA fishing footprints, wind leases, bottom temperature, and survey sightings.',
+    img: rwHabitat,
+    alt: 'Map of right whale critical habitat in the U.S. and Canada, Canada’s 2025 important habitat, and sightings colored by month',
+    fit: 'cover',
+    link: { href: '/projects/rightwhale-exposure-explorer/', label: 'Maps and write-up' },
+  },
+  {
+    phase: 'Analysis',
+    title: 'One checked pipeline, one 5 km grid',
+    text: 'More than 40 scripted QGIS and GDAL steps put every source on the density model’s grid and compute relative strike risk, with and without vessel speed, and a cumulative index.',
+    img: rwSpeedZones,
+    alt: 'Map of U.S. East Coast strike risk outside active speed zones, and Canada’s Gulf of St. Lawrence speed zones with sightings',
+    fit: 'cover',
+    link: { href: '/projects/rightwhale-exposure-explorer/', label: 'How it fits together' },
+  },
+  {
+    phase: 'Open data',
+    title: 'PostGIS and cloud-native files',
+    text: 'The pipeline loads PostGIS and publishes Cloud Optimized GeoTIFFs, a STAC catalog, GeoParquet tables, and PMTiles, each with its license and credits.',
+    img: rwLifecycle,
+    alt: 'The dashboard’s data lifecycle page, from download to the map in five stages',
+    fit: 'contain',
+    link: { href: `${RW}/pipeline`, label: 'How the data is made' },
+  },
+  {
+    phase: 'Delivery',
+    title: 'A live dashboard for any area',
+    text: 'Play the months on 56 grid layers, click any cell, or pick or draw an area for a written summary, a printable report, and a data download.',
+    img: rwArea,
+    alt: 'The dashboard’s results for the Cape Cod Bay speed zone: a written summary beside a map of the area’s 5 km cells',
+    fit: 'cover',
+    link: { href: `${RW}/`, label: 'Open the live dashboard' },
+  },
+];
 
 // The BioSCape workflow in four phases, each with a real image from the work.
 const hls = by['hls-vi-pipeline'].data.maps;
@@ -145,6 +190,50 @@ const bioSteps = [
           </div>
         ))
       }
+    </div>
+  </section>
+
+  <section class="hp-bio" id="right-whale">
+    <div class="wrap">
+      <div class="hp-head">
+        <div>
+          <p class="hp-bio-k">Featured Research · Independent analysis</p>
+          <h2>North Atlantic Right Whale Exposure Explorer</h2>
+          <p class="hp-bio-lede">
+            Where do right whales overlap ship traffic, fishing gear, and offshore wind leases, and in which months? I
+            built a scripted GIS pipeline, a PostGIS database, and a <a href={`${RW}/`}>live dashboard</a> that answer
+            that on a 5 km grid along the U.S. East Coast and into Canadian waters, for any area you pick or draw.
+          </p>
+        </div>
+        <a class="btn hp-light" href="/projects/rightwhale-exposure-explorer/">More about this project →</a>
+      </div>
+
+      <ol class="hp-steps">
+        {
+          rwSteps.map((st, i) => (
+            <li>
+              <div class:list={['hp-step-img', st.fit]}>
+                <Image src={st.img} alt={st.alt} widths={[400, 700]} sizes="(max-width: 900px) calc(100vw - 32px), 270px" />
+              </div>
+              <span class="hp-step-n">{String(i + 1).padStart(2, '0')} · {st.phase}</span>
+              <h3>{st.title}</h3>
+              <p>{st.text}</p>
+              <a href={st.link.href}>{st.link.label} →</a>
+            </li>
+          ))
+        }
+      </ol>
+
+      <div class="hp-deliv">
+        <p>
+          <b>For example:</b> the Cape Cod Bay speed zone holds about 15% of all modeled right whales in April, its
+          peak month. The risk layers are relative indices for comparing places and months, not strike probabilities;
+          this is an independent analysis, not an official NOAA or DFO product.
+        </p>
+        <ul>
+          {['QGIS · GDAL · Python', 'PostGIS', 'FastAPI', 'MapLibre GL JS', 'COG · STAC · GeoParquet · PMTiles', 'Docker · Oracle Cloud'].map((t) => <li>{t}</li>)}
+        </ul>
+      </div>
     </div>
   </section>
 

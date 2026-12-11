@@ -15,6 +15,20 @@ export const profile = {
 
 export const experience = [
   {
+    role: 'Independent Research, North Atlantic Right Whale Exposure Explorer',
+    org: 'Conklin Geospatial, Durango, CO',
+    when: '2026',
+    projects: [
+      { label: 'More about this project', href: '/projects/rightwhale-exposure-explorer/' },
+      { label: 'Live dashboard', href: 'https://rightwhale.conklingeospatial.com/' },
+    ],
+    points: [
+      'Designed and built a scripted QGIS and GDAL pipeline of more than 40 steps that puts right whale density, U.S. and Canadian vessel traffic, fishing gear, offshore wind leases, and ocean temperature on one 5 km grid, with a verification mode that reruns any step and compares it with the published outputs.',
+      'Loaded the results into PostGIS and published them as Cloud Optimized GeoTIFFs, a STAC catalog, GeoParquet tables, and PMTiles, each with its license and credits.',
+      'Built and deployed a live MapLibre and FastAPI dashboard, served with Martin, TiTiler, and Caddy in Docker Compose on Oracle Cloud: 56 monthly grid layers, plus summaries, printable reports, and data downloads for 98 ready-made areas or any area a user draws.',
+    ],
+  },
+  {
     role: 'Research Collaborator',
     org: 'With G. Burch Fisher, Ph.D., Associate Research Scientist, National Science Foundation–funded GCE-SCIPE program, University of Maryland Center for Environmental Science (UMCES)',
     when: '2026 – present',
@@ -92,7 +106,7 @@ export const education = [
     ],
   },
   {
-    what: 'Geographic Information Systems Certificate (in progress; expected December 2026)',
+    what: 'Geographic Information Systems (GIS) Certificate',
     where: 'Fort Lewis College, Durango, CO',
     when: '2026',
     roles: [

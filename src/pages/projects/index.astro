@@ -10,6 +10,7 @@ const projects = await getProjects();
 
 // Sections on this page. Data tools share the plugins section; the other print and story maps live on the Maps page.
 const sections = [
+  { id: 'independent', groups: ['independent'], title: GROUPS.independent.title, blurb: GROUPS.independent.blurb },
   { id: 'umces', groups: ['umces'], title: GROUPS.umces.title, blurb: GROUPS.umces.blurb },
   { id: 'qgis', groups: ['qgis', 'tools'], title: GROUPS.qgis.title, blurb: GROUPS.qgis.blurb },
   { id: 'webmap', groups: ['webmap'], title: GROUPS.webmap.title, blurb: GROUPS.webmap.blurb },

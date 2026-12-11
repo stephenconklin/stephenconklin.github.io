@@ -15,7 +15,7 @@ credit: "Precipitation, temperature, and 1991–2020 normals from the PRISM Clim
 skills: [pipelines, cartography, web-mapping, docs]
 stack: [Python, rasterio, GeoPandas, NumPy, NetCDF CF-1.10, PyQGIS, QML styling, H3, deck.gl, pytest, GitHub Actions, PRISM 800 m]
 cover: ../../assets/projects/prism-storm-analysis/dashboard.jpg
-coverFocus: left center
+coverFocus: left top
 thumb: ../../assets/projects/prism-storm-analysis/dashboard-thumb.jpg
 coverAlt: "The 3D storm map for October 20 to November 4, 2026: a panel with a bar chart of daily precipitation over a two-handle date slider, storm buttons, and totals of 7.987 km³ and a 123.7 mm basin mean, beside the San Juan watershed as extruded hexagons, taller and darker blue where more precipitation fell, highest along the San Juan Mountains in the northeast, with towns and rivers"
 coverEmbed:

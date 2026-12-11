@@ -15,7 +15,7 @@ credit: Done in collaboration with G. Burch Fisher, Ph.D., Associate Research Sc
 skills: [dashboards, timeseries, remote-sensing, pipelines, web-mapping, devops]
 stack: [Python, Plotly Dash, Dash-Leaflet, Dask, Zarr v3, NetCDF, Docker, Gunicorn, Google Cloud Storage]
 cover: ../../assets/projects/bioscape-phenology-explorer/app-overview.jpg
-coverFocus: left center
+coverFocus: left top
 coverAlt: The BioSCape Phenology Explorer showing all LVIS flight boxes across South Africa's Cape and a ten-year NDVI time series for one pixel
 maps:
   - title: LVIS flight boxes over the Cape Floristic Region

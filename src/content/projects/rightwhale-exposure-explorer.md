@@ -19,7 +19,7 @@ stack: [Python, PyQGIS, GDAL, PostGIS, FastAPI, MapLibre GL JS, Chart.js, Martin
 icon: ../../assets/projects/rightwhale-exposure-explorer/icon.png
 iconAlt: "North Atlantic Right Whale Exposure Explorer whale logo"
 cover: ../../assets/projects/rightwhale-exposure-explorer/app-map.jpg
-coverFocus: left center
+coverFocus: left top
 thumb: ../../assets/projects/rightwhale-exposure-explorer/thumb.jpg
 coverAlt: "The North Atlantic Right Whale Exposure Explorer showing modeled April right whale density on a 5 km grid from New York to the Bay of Fundy, with survey sightings colored by month, critical habitat, speed zones, shipping lanes, and wind leases"
 coverCaption: "The map tab in April: modeled right whale density on the 5 km grid, with survey sightings colored by month and the zones that manage ship speed, shipping lanes, and wind leases."

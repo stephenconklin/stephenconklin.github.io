@@ -19,6 +19,7 @@ export type ConceptProject = {
   skills: string[];
   stack: string[];
   cover?: string;
+  coverFocus?: string;
   images: { title: string; url: string }[];
 };
 
@@ -47,6 +48,7 @@ export async function conceptProjects(): Promise<ConceptProject[]> {
         skills: d.skills.map((s) => SKILLS[s]),
         stack: d.stack,
         cover: d.cover ? await url(d.cover) : images[0]?.url,
+        coverFocus: d.cover ? d.coverFocus : undefined,
         images,
       };
     }),

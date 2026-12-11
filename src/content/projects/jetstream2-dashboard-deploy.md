@@ -15,6 +15,7 @@ credit: Done in collaboration with G. Burch Fisher, Ph.D., Associate Research Sc
 skills: [devops, dashboards, docs]
 stack: [Bash, Docker, nginx, Python/Tkinter, R Shiny, Plotly Dash, Python Shiny, Streamlit, MkDocs]
 cover: ../../assets/projects/jetstream2-dashboard-deploy/manage-tab.png
+coverFocus: left top
 coverAlt: The Deploy My Dashboard Manage tab for a live dashboard, reporting a running container, a healthy health check, and HTTP 200 responses
 ---
 

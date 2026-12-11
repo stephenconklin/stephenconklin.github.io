@@ -22,7 +22,7 @@ export const GROUPS = {
     title: 'Independent research',
     short: 'Independent research',
     blurb:
-      'Analyses I design and build on my own from public scientific data, from download to a live web app. The North Atlantic Right Whale Exposure Explorer maps where right whales overlap ship traffic, fishing gear, and offshore wind leases, month by month, along the U.S. East Coast and into Canadian waters.',
+      'Analyses I design and build on my own from public scientific data, from download to a live web app. The North Atlantic Right Whale Exposure Explorer maps where right whales overlap ship traffic, fishing gear, and offshore wind leases, month by month, along the U.S. East Coast and into Canadian waters. PRISM Storm Analysis totals precipitation over any US watershed for a storm and checks it against rain gauges, streamflow, and snowpack.',
   },
   umces: {
     title: 'Research with GCE-SCIPE, UMCES',

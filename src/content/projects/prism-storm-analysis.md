@@ -1,8 +1,8 @@
 ---
 title: PRISM Storm Analysis
 tagline: Python and QGIS tools that total precipitation over any US watershed, for one storm or any run of days, and check the result against rain gauges, streamflow, and snowpack.
-group: tools
-order: 1
+group: independent
+order: 2
 featured: true
 status: public
 repo: https://github.com/stephenconklin/PRISM_Storm_Analysis
@@ -14,9 +14,10 @@ role: Design and development
 credit: "Precipitation, temperature, and 1991–2020 normals from the PRISM Climate Group, Oregon State University. Watershed boundaries, streamflow, and gauge basins from the USGS (Watershed Boundary Dataset, Water Data API, and NLDI); rain gauges from RCC-ACIS; SNOTEL from NRCS; dams from the National Inventory of Dams."
 skills: [pipelines, cartography, web-mapping, docs]
 stack: [Python, rasterio, GeoPandas, NumPy, NetCDF CF-1.10, PyQGIS, QML styling, H3, deck.gl, pytest, GitHub Actions, PRISM 800 m]
-cover: ../../assets/projects/prism-storm-analysis/hex-storms-both.jpg
-thumb: ../../assets/projects/prism-storm-analysis/hex-thumb.jpg
-coverAlt: "The San Juan watershed as extruded hexagons for both late-2026 storms together, taller and darker blue where more precipitation fell, highest along the San Juan Mountains in the northeast, with the main towns and rivers"
+cover: ../../assets/projects/prism-storm-analysis/dashboard.jpg
+coverFocus: left center
+thumb: ../../assets/projects/prism-storm-analysis/dashboard-thumb.jpg
+coverAlt: "The 3D storm map for October 20 to November 4, 2026: a panel with a bar chart of daily precipitation over a two-handle date slider, storm buttons, and totals of 7.987 km³ and a 123.7 mm basin mean, beside the San Juan watershed as extruded hexagons, taller and darker blue where more precipitation fell, highest along the San Juan Mountains in the northeast, with towns and rivers"
 coverEmbed:
   src: /viz/san-juan-storms-2026/index.html
   title: "3D hex map of the two San Juan River storms, October–November 2026"

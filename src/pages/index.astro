@@ -172,7 +172,7 @@ const bioSteps = [
       </a>
       {ring.map(({ p, x, y }) => (
         <a class="hp-ring-node" href={`/projects/${p.id}/`} style={`left:${x.toFixed(2)}%;top:${y.toFixed(2)}%`}>
-          <Image src={p.data.thumb ?? p.data.cover!} alt="" widths={[160, 320]} sizes="(max-width: 760px) 72px, 112px" loading="eager" />
+          <Image src={p.data.thumb ?? p.data.cover!} alt="" style={!p.data.thumb && p.data.coverFocus ? `object-position:${p.data.coverFocus}` : undefined} widths={[160, 320]} sizes="(max-width: 760px) 72px, 112px" loading="eager" />
           <span>{p.data.title}</span>
         </a>
       ))}
@@ -287,7 +287,7 @@ const bioSteps = [
       {
         work.map(({ p, label, result }) => (
           <a class="hp-card" href={`/projects/${p.id}/`}>
-            {p.data.cover && <Image src={p.data.cover} alt={p.data.coverAlt ?? ''} widths={[480, 800]} sizes="(max-width: 800px) calc(100vw - 32px), 380px" />}
+            {p.data.cover && <Image src={p.data.cover} alt={p.data.coverAlt ?? ''} style={p.data.coverFocus && `object-position:${p.data.coverFocus}`} widths={[480, 800]} sizes="(max-width: 800px) calc(100vw - 32px), 380px" />}
             <span class="hp-label">{label}</span>
             <h3>{p.data.title}</h3>
             <p>{result}</p>

@@ -32,6 +32,9 @@ const projects = defineCollection({
       coverAlt: z.string().optional(),
       // Optional square image for small round thumbnails (the home page ring) when the cover crops badly.
       thumb: image().optional(),
+      // Optional CSS object-position for the cover where it is cropped (cards, thumbnails), e.g. 'left center'
+      // for an app screenshot with its control panel on the left, so the panel is not cut off.
+      coverFocus: z.string().optional(),
       // Optional square app or plugin icon, shown beside the title on the project page and its card.
       icon: image().optional(),
       iconAlt: z.string().optional(),

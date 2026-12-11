@@ -7,17 +7,19 @@ import { STATUS_LABEL, type Project } from '../lib/projects';
 interface Props {
   project: Project;
   large?: boolean;
+  /** Full-row card: image on the left, text on the right (stacks on narrow screens). */
+  wide?: boolean;
 }
-const { project, large = false } = Astro.props;
+const { project, large = false, wide = false } = Astro.props;
 const d = project.data;
 const href = `/projects/${project.id}/`;
 ---
 
-<article class:list={['card', { large }]}>
+<article class:list={['card', { large, wide }]}>
   <a href={href} class="media" tabindex="-1" aria-hidden="true">
     {
       d.cover ? (
-        <Image src={d.cover} alt="" widths={[420, 720, 1000]} sizes={large ? '(max-width: 800px) calc(100vw - 32px), 560px' : '(max-width: 700px) calc(100vw - 32px), 380px'} />
+        <Image src={d.cover} alt="" style={d.coverFocus && `object-position:${d.coverFocus}`} widths={[420, 720, 1000]} sizes={large || wide ? '(max-width: 800px) calc(100vw - 32px), 560px' : '(max-width: 700px) calc(100vw - 32px), 380px'} />
       ) : (
         <div class="ph">
           <Contours class="bg" seed={d.title.length * 17 + 3} />
@@ -147,5 +149,31 @@ const href = `/projects/${project.id}/`;
   }
   .large h3 {
     font-size: 1.45rem;
+  }
+  .wide {
+    grid-column: 1 / -1;
+  }
+  @media (min-width: 760px) {
+    .wide {
+      flex-direction: row;
+    }
+    .wide .media {
+      flex: 0 0 52%;
+      aspect-ratio: auto;
+      min-height: 280px;
+    }
+    .wide .body {
+      padding: 1.5rem 1.75rem;
+      justify-content: center;
+    }
+    .wide h3 {
+      font-size: 1.4rem;
+    }
+    .wide p {
+      font-size: 1rem;
+    }
+    .wide .chips {
+      margin-top: 0.4rem;
+    }
   }
 </style>

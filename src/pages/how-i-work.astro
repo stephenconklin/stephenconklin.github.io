@@ -277,7 +277,7 @@ const nodeInfo = Object.fromEntries(
       const n = nodeInfo[id];
       const p = n.project;
       info.innerHTML = p
-        ? `${p.cover ? `<img src="${p.cover}" alt="">` : ''}<div>${p.statusLabel ? `<p class="st">${esc(p.statusLabel)}</p>` : ''}<h3>${esc(p.title)}</h3><p>${esc(p.tagline)}</p><a href="${p.href}">${esc(p.cta || 'Open project →')}</a></div>`
+        ? `${p.cover ? `<img src="${p.cover}" alt=""${p.coverFocus ? ` style="object-position:${esc(p.coverFocus)}"` : ''}>` : ''}<div>${p.statusLabel ? `<p class="st">${esc(p.statusLabel)}</p>` : ''}<h3>${esc(p.title)}</h3><p>${esc(p.tagline)}</p><a href="${p.href}">${esc(p.cta || 'Open project →')}</a></div>`
         : `<div><h3>${esc(n.label)}</h3><p>Follow the highlighted path to see which of my tools touch this.</p></div>`;
       info.hidden = false;
     }

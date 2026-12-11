@@ -15,6 +15,7 @@ credit: Drone survey data (orthomosaic, DSMs, change raster) from research by Jo
 skills: [web-mapping, terrain, cartography]
 stack: [MapLibre GL JS, GDAL, Python (rasterio, numpy, SciPy, Pillow), Terrarium tiles, WebP tiles, AWS Terrain Tiles, Esri World Imagery]
 cover: ../../assets/projects/dolores-river-change-detection/oblique.jpg
+coverFocus: left center
 coverAlt: 3D view of the Dolores River survey reach with erosion in red and deposition in blue draped over the drone imagery
 figureSets:
   - title: "Comparing settings: what the change layer adds"

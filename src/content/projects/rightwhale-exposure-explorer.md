@@ -4,7 +4,8 @@ tagline: A live dashboard and scripted GIS pipeline that map where North Atlanti
 group: independent
 order: 1
 featured: true
-status: upcoming
+status: public
+repo: https://github.com/stephenconklin/rightwhale
 links:
   - label: Live dashboard
     url: https://rightwhale.conklingeospatial.com/

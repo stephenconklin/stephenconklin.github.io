@@ -9,7 +9,7 @@ repo: https://github.com/stephenconklin/PRISM_Storm_Analysis
 links:
   - label: Open the 3D map full screen
     url: /viz/san-juan-storms-2026/index.html
-context: Python and QGIS tools, 2026
+context: Independent analysis · 2026
 role: Design and development
 credit: "Precipitation, temperature, and 1991–2020 normals from the PRISM Climate Group, Oregon State University. Watershed boundaries, streamflow, and gauge basins from the USGS (Watershed Boundary Dataset, Water Data API, and NLDI); rain gauges from RCC-ACIS; SNOTEL from NRCS; dams from the National Inventory of Dams."
 skills: [pipelines, cartography, web-mapping, docs]

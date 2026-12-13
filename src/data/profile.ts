@@ -10,7 +10,7 @@ export const profile = {
   intro:
     'Geospatial analyst, cartographer, and developer. Visualizing spatial data as maps and web apps, and building remote sensing workflows and research tools for satellite, aerial, and drone imagery.',
   summary:
-    'Research Collaborator with G. Burch Fisher, Ph.D., an Associate Research Scientist with the National Science Foundation–funded GCE-SCIPE program at the University of Maryland Center for Environmental Science. With Dr. Fisher, I build remote sensing workflows and research tools for satellite imagery, most recently for BioSCape, a NASA-funded biodiversity project in South Africa. Before that: over two decades of web development and data systems work, and fieldwork in Colorado’s San Juan Mountains.',
+    'I’m a geospatial analyst, cartographer, and developer who turns satellite, drone, and field data into analysis-ready datasets, maps, and web apps. I’m a Research Collaborator with G. Burch Fisher, Ph.D., an Associate Research Scientist with the National Science Foundation–funded GCE-SCIPE program at the University of Maryland Center for Environmental Science. With Dr. Fisher, I build remote sensing workflows and research tools for satellite imagery, most recently for BioSCape, a NASA-funded biodiversity project in South Africa. After 20+ years building web and data systems, I now bring that engineering background to environmental work. I thrive on technical challenges, both at the keyboard and in the field, and I’m driven by projects that advance conservation and scientific discovery.',
 };
 
 export const experience = [
@@ -116,6 +116,19 @@ export const education = [
         when: 'Fall 2026',
       },
     ],
+  },
+];
+
+// Athletics, service, and other activities, shown under Education on the About page.
+export const activities = [
+  {
+    what: 'U.S. National Team, Whitewater Slalom',
+    where: 'C-1: 1995, 1998 – 2000',
+    detail: 'World Cup, World Championship, Olympic Trials, and National Championship events',
+  },
+  {
+    what: 'Athlete Representative',
+    where: 'USA Canoe/Kayak board',
   },
 ];
 

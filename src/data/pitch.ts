@@ -2,7 +2,7 @@
 
 export const headline = 'Remote sensing, cartography, and geospatial tools';
 export const subline =
-  'Geospatial analyst, cartographer, and developer. I process satellite, drone, and field data into analysis-ready datasets, maps, and web apps.';
+  'I’m a geospatial analyst, cartographer, and developer who turns satellite, drone, and field data into analysis-ready datasets, maps, and web apps. After 20+ years building web and data systems, I now bring that engineering background to environmental work. I thrive on technical challenges, both at the keyboard and in the field, and I’m driven by projects that advance conservation and scientific discovery.';
 
 // Organizations and programs the work was done with or for. Plain text, no logos.
 export const workedWith = [

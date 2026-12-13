@@ -4,7 +4,7 @@ import { Image } from 'astro:assets';
 // Alternative: landscape 4:3 crop, fieldwork-san-juans-wide.jpg (use a 380px column).
 import fieldwork from '../assets/profile/fieldwork-san-juans.jpg';
 import Base from '../layouts/Base.astro';
-import { profile, experience, education, coursework, toolbox } from '../data/profile';
+import { profile, experience, education, coursework, toolbox, activities } from '../data/profile';
 import { linkFisher } from '../lib/people';
 ---
 
@@ -93,6 +93,19 @@ import { linkFisher } from '../lib/people';
         </section>
 
         <section>
+          <h2>Athletics and service</h2>
+          {
+            activities.map((a) => (
+              <div class="edu">
+                <h3>{a.what}</h3>
+                <p class:list={{ tight: a.detail }}>{a.where}</p>
+                {a.detail && <p>{a.detail}</p>}
+              </div>
+            ))
+          }
+        </section>
+
+        <section>
           <h2>Toolbox</h2>
           {
             toolbox.map((t) => (
@@ -107,31 +120,12 @@ import { linkFisher } from '../lib/people';
             ))
           }
         </section>
-
-        <section>
-          <h2>Outside the screen</h2>
-          <ul class="outside">
-            <li>
-              <b>On the water:</b> river running, paddleboarding, and offshore sailing. Former
-              U.S. National Team whitewater slalom racer and Athlete Representative on the USA Canoe/Kayak board.
-            </li>
-            <li><b>On land:</b> discovering new landscapes by bike, on rock, and on foot.</li>
-            <li><b>At home:</b> family and music.</li>
-          </ul>
-        </section>
       </div>
     </div>
   </div>
 </Base>
 
 <style>
-  .outside {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    gap: 0.6rem;
-  }
   .page {
     padding-top: clamp(40px, 6vw, 72px);
     padding-bottom: 72px;
@@ -251,6 +245,9 @@ import { linkFisher } from '../lib/people';
     margin: 0 0 1rem;
     color: var(--muted);
     font-size: 0.93rem;
+  }
+  .edu p.tight {
+    margin-bottom: 0.2rem;
   }
   .sub {
     font-family: var(--font-mono);

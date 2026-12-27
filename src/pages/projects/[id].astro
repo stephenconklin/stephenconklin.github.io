@@ -389,6 +389,10 @@ const coverFull = coverMapFull ? await fullRes(coverMapFull) : undefined;
     border-radius: 6px;
     background: var(--surface);
   }
+  /* A 16:9 embed, e.g. a YouTube video */
+  .prose :global(figure.embed.wide iframe) {
+    aspect-ratio: 16 / 9;
+  }
   .prose :global(figure.embed figcaption) {
     margin-top: 0.5rem;
     font-size: 0.9rem;

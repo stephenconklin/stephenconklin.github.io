@@ -7,7 +7,7 @@ import { homeMaps } from '../data/gallery';
 import { getImage, Image } from 'astro:assets';
 import fireDialog from '../assets/projects/qgis-wildfire-analysis-toolkit/run-1-dialog.png';
 import fireSeverity from '../assets/projects/qgis-wildfire-analysis-toolkit/cover-severity.jpg';
-import manageTab from '../assets/projects/jetstream2-dashboard-deploy/manage-tab.png';
+import manageTab from '../assets/projects/jetstream2-dashboard-deploy/step-4-manage.png';
 import terrainQgis from '../assets/projects/qgis-stacked-terrain-builder/run-2-qgis.jpg';
 
 const projects = await conceptProjects();
@@ -125,9 +125,9 @@ const habits = [
   },
   {
     title: 'Build it to keep running',
-    text: 'Long jobs and live apps fail in ordinary ways, so they’re built to recover: NAIP downloads resume where they stopped, the HLS pipeline works one tile at a time to keep disk use low, and deployed dashboards restart on a crash, with a watchdog for apps that stop answering.',
+    text: 'Long jobs and live apps fail in ordinary ways, so they’re built to recover: NAIP downloads resume where they stopped, the HLS pipeline works one tile at a time to keep disk use low, and deployed dashboards restart on a crash, with a watchdog for apps that stop answering. If a new version of a dashboard won’t start, the previous one is put back.',
     img: manageTab,
-    alt: 'The Manage tab of Jetstream2 Dashboard Deploy, showing service status, storage, and logs',
+    alt: 'The Manage tab of Jetstream2 Dashboard Deploy for a live dashboard, with the headline Everything is working, buttons to restart, stop, and save a report, and the app’s log',
     links: [
       { label: 'Jetstream2 Dashboard Deploy', href: '/projects/jetstream2-dashboard-deploy/' },
       { label: 'NAIP Harvest M2M', href: '/projects/naip-harvest-m2m/' },
@@ -136,7 +136,7 @@ const habits = [
   },
   {
     title: 'Make it easy to hand over',
-    text: 'Each project includes what someone else needs to run it: documentation sites for the BioSCape pipelines, a user guide for the Jetstream2 deployer, map styles embedded in the files they style, an ArcGIS Pro export for Stacked Terrain, and credit for the people whose work mine builds on.',
+    text: 'Each project includes what someone else needs to run it: documentation sites for the BioSCape pipelines, a user guide and video tutorial for the Jetstream2 deployer, map styles embedded in the files they style, an ArcGIS Pro export for Stacked Terrain, and credit for the people whose work mine builds on.',
     img: terrainQgis,
     alt: 'QGIS with a Stacked Terrain Builder run loaded as one styled group of layers',
     links: [

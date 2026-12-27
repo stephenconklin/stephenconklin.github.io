@@ -4,7 +4,7 @@ How the current screenshots were made, so new ones match. Three kinds:
 
 1. **Web dashboards you click through yourself** (BioSCape Phenology Explorer)
 2. **Live web maps that open at a fixed view from a URL** (Dolores River)
-3. **Desktop apps on a remote instance** (Jetstream2 Dashboard Deploy)
+3. **Pictures copied from the project's own repo** (Jetstream2 Dashboard Deploy)
 
 Images go in `src/assets/projects/<project>/` (or `src/assets/maps/` for stand-alone maps). Astro makes the
 responsive web sizes at build time, so save at full resolution and don't pre-shrink below the sizes below.
@@ -147,13 +147,21 @@ one window.
 
 ---
 
-## 3. Desktop apps on a remote instance (Jetstream2 Dashboard Deploy)
+## 3. Pictures from the project's repo (Jetstream2 Dashboard Deploy)
 
-The repo's own guide sets the standard: **window 1100 × 820**, normal scale, default light theme, cropped to the app
-content (no window title bar). See `docs/user-guide/SCREENSHOTS.md` in the Jetstream2 repo.
+The pictures come from the `Jetstream2_Dashboard_Deploy` repo, which keeps them current with the app (December 2026,
+v1.7.1). Don't capture new ones for this site: copy them from there, at full size
+except for the crop below.
 
-- **Redact the instance IP** to `149.165.xxx.xxx` before publishing (the Manage tab shows it).
-- Before capturing the Manage tab: click **Free up space** (so Storage shows no warning) and **Show latest** (so the
-  log pane isn't empty).
-- The portfolio's current Manage-tab image was taken through the web desktop in a browser at a larger size, then
-  cropped, redacted and had the storage warning blanked. Recapture at 1100 × 820 for the repo guide.
+| File in `src/assets/projects/jetstream2-dashboard-deploy/` | Copied from (in the project's repo) |
+|---|---|
+| `step-4-manage.png` (main image, and How I work) | `docs/assets/readme/03-manage-tab.png` |
+| `step-1-your-app.png` | `docs/user-guide/assets/screenshots/p3-tab1-detected.png` |
+| `step-3-publish.png` | `docs/user-guide/assets/screenshots/p3-tab3-ready.png` |
+| `published-dashboard.png` | `docs/assets/readme/02-published-dashboard.png` |
+
+- The two step pictures are cropped to the top 1100 × 350 px, because the rest of the window is empty.
+- How they're taken is described in `docs/user-guide/SCREENSHOTS.md` in that repo.
+- They show made-up data and masked addresses (`149.165.xxx.xxx`). Check that this is still so before copying a new one.
+- When a picture changes, check its alt text and caption on the project page and in `src/pages/how-i-work.astro`.
+- Publish nothing from that repo's `_Working_Files/` folder.

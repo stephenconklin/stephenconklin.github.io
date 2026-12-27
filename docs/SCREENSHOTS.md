@@ -30,7 +30,7 @@ Used for: the BioSCape main image, its four map crops and the dashboard tour (Oc
 Tips: pick a pixel with a clear seasonal signal for chart shots; keep the LVIS flight boxes overlay on and the HLS
 tile grid off; satellite basemap.
 
-### Crop (removes the browser bar and IP address)
+### Crop (removes the browser bar and address)
 
 ```bash
 python3 -I dev/screenshots/crop_dashboard.py src/assets/projects/bioscape-phenology-explorer ~/Desktop/Screenshots/1.png:overview:map ~/Desktop/Screenshots/4.png:annual-cycles

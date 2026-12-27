@@ -8,12 +8,12 @@ status: public
 repo: https://github.com/stephenconklin/BioSCape_Phenology_Explorer
 links:
   - label: Live dashboard
-    url: http://149.165.155.71
+    url: https://bioscape-dashboard.ees250056.projects.jetstream-cloud.org/
 context: With G. Burch Fisher, Ph.D. (CGC-SCIPE, UMCES) · NASA BioSCape, 2026
 role: Data pipelines, datacube and dashboard deliverables, design and development, deployment
 credit: Done in collaboration with G. Burch Fisher, Ph.D., Associate Research Scientist, CGC-SCIPE program, UMCES.
 skills: [dashboards, timeseries, remote-sensing, pipelines, web-mapping, devops]
-stack: [Python, Plotly Dash, Dash-Leaflet, Dask, Zarr v3, NetCDF, Docker, Gunicorn, Google Cloud Storage]
+stack: [Python, Plotly Dash, Dash-Leaflet, Dask, Zarr v3, NetCDF, Docker, nginx, Gunicorn, Google Cloud Storage]
 cover: ../../assets/projects/bioscape-phenology-explorer/app-overview.jpg
 coverFocus: left top
 coverAlt: The BioSCape Phenology Explorer showing all LVIS flight boxes across South Africa's Cape and a ten-year NDVI time series for one pixel
@@ -30,10 +30,10 @@ maps:
     caption: Average vegetation greenness along the south coast, 2016–2025.
     src: ../../assets/projects/bioscape-phenology-explorer/map-g5-6.jpg
     alt: Map of mean NDVI across flight box G5_6 on South Africa's south coast
-  - title: Mean NDVI, region G5_25
+  - title: Mean NDVI, flight box G5_25
     caption: Fine-scale vegetation patterns in mountain terrain.
     src: ../../assets/projects/bioscape-phenology-explorer/map-g5-25.jpg
-    alt: Map of mean NDVI for region G5_25 in mountainous terrain
+    alt: Map of mean NDVI for flight box G5_25 in mountainous terrain
 ---
 
 [BioSCape](https://www.bioscape.io/), the Biodiversity Survey of the Cape, uses remote sensing and field data to understand biodiversity on land and in the water across South Africa's Greater Cape Floristic Region, one of the world's 36 biodiversity hotspots. It's a US–South Africa collaboration funded by NASA, South Africa's NRF/SAEON, and UNESCO, with scientists from around the world.
@@ -70,8 +70,8 @@ I did this work as a Research Collaborator with [G. Burch Fisher, Ph.D.](https:/
 
 ![The sidebar listing all per-pixel phenology metrics, with a pixel's raw and smoothed NDVI time series](../../assets/projects/bioscape-phenology-explorer/app-metrics.jpg)
 
-*Pixel metrics: the full set of precomputed phenology metrics for the selected pixel — peak, productivity, seasonality, variability, and bimodality.*
+*Pixel metrics: the full set of phenology metrics, calculated for the selected pixel — peak, productivity, seasonality, variability, and bimodality.*
 
 ## Engineering
 
-The datacubes are rechunked to Zarr v3 for fast single-pixel reads and loaded lazily with Dask, so full cubes never sit in memory. The same code reads from a local volume or straight from Google Cloud Storage. Production runs in Docker on an NSF Jetstream2 instance.
+The datacubes are rechunked to Zarr v3 for fast single-pixel reads and loaded lazily with Dask, so full cubes never sit in memory. The same code reads from a local volume or straight from Google Cloud Storage. Production runs in Docker behind nginx on an NSF Jetstream2 instance, served over HTTPS and published with [Jetstream2 Dashboard Deploy](/projects/jetstream2-dashboard-deploy/).

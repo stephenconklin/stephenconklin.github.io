@@ -5,7 +5,7 @@ group: independent
 order: 1
 featured: true
 status: public
-repo: https://github.com/stephenconklin/rightwhale
+repo: https://github.com/stephenconklin/North_Atlantic_Right_Whale_Exposure_Explorer
 links:
   - label: Live dashboard
     url: https://rightwhale.conklingeospatial.com/

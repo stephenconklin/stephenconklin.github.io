@@ -10,7 +10,7 @@ export const profile = {
   intro:
     'Geospatial analyst, cartographer, and developer. Visualizing spatial data as maps and web apps, and building remote sensing workflows and research tools for satellite, aerial, and drone imagery.',
   summary:
-    'I’m a geospatial analyst, cartographer, and developer who turns satellite, drone, and field data into analysis-ready datasets, maps, and web apps. I’m a Research Collaborator with G. Burch Fisher, Ph.D., an Associate Research Scientist with the National Science Foundation–funded GCE-SCIPE program at the University of Maryland Center for Environmental Science. With Dr. Fisher, I build remote sensing workflows and research tools for satellite imagery, most recently for BioSCape, a NASA-funded biodiversity project in South Africa. After 20+ years building web and data systems, I now bring that engineering background to environmental work. I thrive on technical challenges, both at the keyboard and in the field, and I’m driven by projects that advance conservation and scientific discovery.',
+    'I’m a geospatial analyst, cartographer, and developer who turns satellite, drone, and field data into analysis-ready datasets, maps, and web apps. I’m a Research Collaborator with G. Burch Fisher, Ph.D., an Associate Research Scientist with the National Science Foundation–funded CGC-SCIPE program at the University of Maryland Center for Environmental Science. With Dr. Fisher, I build remote sensing workflows and research tools for satellite imagery, most recently for BioSCape, a NASA-funded biodiversity project in South Africa. After 20+ years building web and data systems, I now bring that engineering background to environmental work. I thrive on technical challenges, both at the keyboard and in the field, and I’m driven by projects that advance conservation and scientific discovery.',
 };
 
 export const experience = [
@@ -30,7 +30,7 @@ export const experience = [
   },
   {
     role: 'Research Collaborator',
-    org: 'With G. Burch Fisher, Ph.D., Associate Research Scientist, National Science Foundation–funded GCE-SCIPE program, University of Maryland Center for Environmental Science (UMCES)',
+    org: 'With G. Burch Fisher, Ph.D., Associate Research Scientist, National Science Foundation–funded CGC-SCIPE program, University of Maryland Center for Environmental Science (UMCES)',
     when: '2026 – present',
     points: [
       'Engineered an 11-step Bash/Python pipeline for NASA Harmonized Landsat/Sentinel-2 (HLS 2.0) data, enabling reproducible time-series vegetation index analysis.',

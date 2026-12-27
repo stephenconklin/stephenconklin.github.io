@@ -25,10 +25,10 @@ export const GROUPS = {
       'Analyses I design and build on my own from public scientific data, from download to a live web app. The North Atlantic Right Whale Exposure Explorer maps where right whales overlap ship traffic, fishing gear, and offshore wind leases, month by month, along the U.S. East Coast and into Canadian waters. PRISM Storm Analysis totals precipitation over any US watershed for a storm and checks it against rain gauges, streamflow, and snowpack.',
   },
   umces: {
-    title: 'Research with GCE-SCIPE, UMCES',
+    title: 'Research with CGC-SCIPE, UMCES',
     short: 'Research',
     blurb:
-      'I work as a Research Collaborator with G. Burch Fisher, Ph.D., an Associate Research Scientist with the National Science Foundation–funded GCE-SCIPE program at the University of Maryland Center for Environmental Science. Our projects span remote sensing and research software. For BioSCape, a NASA-funded US–South Africa biodiversity project, two of my tools turn satellite imagery into phenology datacubes used as model inputs, and the BioSCape Phenology Explorer lets researchers browse them. Other work automates NAIP aerial imagery downloads, deploys research dashboards on Jetstream2, and maps evergreen understory shrubs in Pennsylvania.',
+      'I work as a Research Collaborator with G. Burch Fisher, Ph.D., an Associate Research Scientist with the National Science Foundation–funded CGC-SCIPE program at the University of Maryland Center for Environmental Science. Our projects span remote sensing and research software. For BioSCape, a NASA-funded US–South Africa biodiversity project, two of my tools turn satellite imagery into phenology datacubes used as model inputs, and the BioSCape Phenology Explorer lets researchers browse them. Other work automates NAIP aerial imagery downloads, deploys research dashboards on Jetstream2, and maps evergreen understory shrubs in Pennsylvania.',
   },
   webmap: {
     title: 'Maps & cartography',

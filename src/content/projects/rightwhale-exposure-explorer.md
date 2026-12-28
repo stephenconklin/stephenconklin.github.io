@@ -83,7 +83,7 @@ maps:
 
 About 382 North Atlantic right whales were alive in 2025. Ship strikes and entanglement in fishing gear are the main threats to the species, and both depend on where whales and human activity overlap, and when. The **North Atlantic Right Whale Exposure Explorer** maps that overlap month by month on a 5 km grid along the U.S. East Coast and into Canadian waters, and lets anyone ask the same questions of any area they pick or draw.
 
-I designed and built all of it: the data sourcing, a scripted QGIS and GDAL pipeline, a PostGIS database, the analysis, figures for print, and the live dashboard, which runs on a cloud server I set up. The risk layers are **relative indices** (expected whales × exposure) for comparing places and months, not strike probabilities. It is an independent analysis, not an official NOAA or DFO product.
+The project includes a scripted QGIS and GDAL pipeline that prepares the public source data, a PostGIS database, the exposure analysis, figures for print, and a live dashboard hosted on a cloud server. The risk layers are **relative indices** (expected whales × exposure) for comparing places and months, not strike probabilities. It is an independent analysis, not an official NOAA or DFO product.
 
 ## How it fits together
 

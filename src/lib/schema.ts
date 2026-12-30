@@ -12,7 +12,7 @@ export const person = () => ({
   jobTitle: profile.title,
   description: profile.intro,
   sameAs: [profile.github],
-  knowsAbout: ['Remote sensing', 'Cartography', 'GIS', 'QGIS plugin development', 'Web mapping', 'Phenology'],
+  knowsAbout: ['Remote sensing', 'Cartography', 'GIS', 'QGIS plugin development', 'Web mapping', 'Phenology', 'Cloud-native geospatial', 'Open-source geospatial software'],
 });
 
 export const website = () => ({

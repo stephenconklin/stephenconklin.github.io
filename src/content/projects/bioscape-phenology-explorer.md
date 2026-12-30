@@ -12,7 +12,7 @@ links:
 context: With G. Burch Fisher, Ph.D. (CGC-SCIPE, UMCES) · NASA BioSCape, 2026
 role: Data pipelines, datacube and dashboard deliverables, design and development, deployment
 credit: Done in collaboration with G. Burch Fisher, Ph.D., Associate Research Scientist, CGC-SCIPE program, UMCES.
-skills: [dashboards, timeseries, remote-sensing, pipelines, web-mapping, devops]
+skills: [dashboards, timeseries, remote-sensing, pipelines, cloud-native, web-mapping, devops]
 stack: [Python, Plotly Dash, Dash-Leaflet, Dask, Zarr v3, NetCDF, Docker, nginx, Gunicorn, Google Cloud Storage]
 cover: ../../assets/projects/bioscape-phenology-explorer/app-overview.jpg
 coverFocus: left top

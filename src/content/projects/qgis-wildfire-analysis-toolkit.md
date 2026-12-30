@@ -11,7 +11,7 @@ links:
     url: https://plugins.qgis.org/plugins/wildfire_analysis_toolkit/
 context: QGIS plugin, 2026 (version 2.1)
 role: Design and development
-skills: [qgis-dev, remote-sensing, cartography, pipelines]
+skills: [qgis-dev, remote-sensing, cartography, pipelines, cloud-native]
 stack: [PyQGIS, GDAL, numpy, NASA HLS v2.0, Microsoft Planetary Computer (STAC), Landsat C2 L2, Sentinel-2 L2A, "USGS MTBS fire records and perimeters, USFS MTBS map and image services"]
 icon: ../../assets/projects/qgis-wildfire-analysis-toolkit/icon.png
 iconAlt: "Wildfire Analysis Toolkit icon"

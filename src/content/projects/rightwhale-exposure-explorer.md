@@ -1,6 +1,6 @@
 ---
 title: North Atlantic Right Whale Exposure Explorer
-tagline: A live dashboard and scripted GIS pipeline that map where North Atlantic right whales overlap ship traffic, fishing gear, and offshore wind leases, month by month, along the U.S. East Coast and into Canadian waters.
+tagline: An interactive dashboard and scripted GIS pipeline that map where North Atlantic right whales overlap ship traffic, fishing gear, and offshore wind leases, month by month, along the U.S. East Coast and into Canadian waters.
 group: independent
 order: 1
 featured: true
@@ -14,7 +14,7 @@ links:
 context: Independent analysis · 2026
 role: Research design, data pipeline, analysis, cartography, database, dashboard, and deployment
 credit: "Built on public data from the Duke University Marine Geospatial Ecology Lab (right whale density model, Roberts et al. 2024), NOAA Fisheries, Fisheries and Oceans Canada, MarineCadastre.gov, the Copernicus Marine Service, OBIS-SEAMAP, iNaturalist, BOEM, and GEBCO. An independent analysis, not an official NOAA or DFO product."
-skills: [dashboards, web-mapping, pipelines, cartography, devops, docs]
+skills: [dashboards, web-mapping, pipelines, cloud-native, cartography, devops, docs]
 stack: [Python, PyQGIS, GDAL, PostGIS, FastAPI, MapLibre GL JS, Chart.js, Martin, TiTiler, Caddy, Docker Compose, Oracle Cloud, Cloud Optimized GeoTIFF, STAC, GeoParquet, PMTiles]
 icon: ../../assets/projects/rightwhale-exposure-explorer/icon.png
 iconAlt: "North Atlantic Right Whale Exposure Explorer whale logo"
@@ -83,7 +83,7 @@ maps:
 
 About 382 North Atlantic right whales were alive in 2025. Ship strikes and entanglement in fishing gear are the main threats to the species, and both depend on where whales and human activity overlap, and when. The **North Atlantic Right Whale Exposure Explorer** maps that overlap month by month on a 5 km grid along the U.S. East Coast and into Canadian waters, and lets anyone ask the same questions of any area they pick or draw.
 
-The project includes a scripted QGIS and GDAL pipeline that prepares the public source data, a PostGIS database, the exposure analysis, figures for print, and a live dashboard hosted on a cloud server. The risk layers are **relative indices** (expected whales × exposure) for comparing places and months, not strike probabilities. It is an independent analysis, not an official NOAA or DFO product.
+The project includes a scripted QGIS and GDAL pipeline that prepares the public source data, a PostGIS database, the exposure analysis, figures for print, and an interactive dashboard hosted on a cloud server. The risk layers are **relative indices** (expected whales × exposure) for comparing places and months, not strike probabilities. It is an independent analysis, not an official NOAA or DFO product.
 
 ## How it fits together
 

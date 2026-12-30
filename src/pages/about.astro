@@ -4,13 +4,22 @@ import { Image } from 'astro:assets';
 // Alternative: landscape 4:3 crop, fieldwork-san-juans-wide.jpg (use a 380px column).
 import fieldwork from '../assets/profile/fieldwork-san-juans.jpg';
 import Base from '../layouts/Base.astro';
-import { profile, experience, education, coursework, toolbox, activities } from '../data/profile';
+import { profile, experience, education, coursework, toolbox, activities, type Point } from '../data/profile';
 import { linkFisher } from '../lib/people';
+import { italicize } from '../lib/text';
+
+// A bullet as HTML: species names in italics, and its project name linked (in bold when it leads the bullet).
+const pointHtml = (pt: Point) => {
+  if (typeof pt === 'string') return italicize(pt);
+  const a = `<a href="${pt.link.href}">${italicize(pt.link.label)}</a>`;
+  const html = italicize(pt.text).replace(italicize(pt.link.label), pt.lead ? `<b>${a}</b>` : a);
+  return pt.more ? `${html} <a href="${pt.more.href}">${italicize(pt.more.label)} →</a>` : html;
+};
 ---
 
 <Base
   title="About"
-  description="About Stephen Conklin, geospatial analyst, cartographer, and developer: experience, education, and toolbox."
+  description="Stephen Conklin is a geospatial analyst, cartographer, and developer in Durango, Colorado: field sampling, data pipelines, maps, and web apps."
   schema={graph({ '@type': 'ProfilePage', mainEntity: person() }, breadcrumbs([['About', '/about/']]))}
 >
   <div class="wrap page">
@@ -18,7 +27,7 @@ import { linkFisher } from '../lib/people';
       <div>
         <p class="eyebrow">About</p>
         <h1>{profile.name}</h1>
-        <p class="lede" set:html={linkFisher(profile.summary)} />
+        {profile.summary.map((text) => <p class="lede" set:html={linkFisher(text)} />)}
         <div class="actions">
           <a class="btn" href="/contact/">Contact</a>
           <a class="btn ghost" href={profile.github}>GitHub</a>
@@ -49,7 +58,7 @@ import { linkFisher } from '../lib/people';
                 {e.points.length > 0 && (
                   <ul>
                     {e.points.map((pt) => (
-                      <li>{pt}</li>
+                      <li set:html={pointHtml(pt)} />
                     ))}
                   </ul>
                 )}
@@ -77,12 +86,6 @@ import { linkFisher } from '../lib/people';
               <div class="edu">
                 <h3>{e.what}</h3>
                 <p>{e.where}</p>
-                {e.roles?.map((r) => (
-                  <div class="role">
-                    <b>{r.role}</b>, {r.course}
-                    {r.detail && <span>{r.detail}</span>}
-                  </div>
-                ))}
               </div>
             ))
           }
@@ -93,7 +96,7 @@ import { linkFisher } from '../lib/people';
         </section>
 
         <section>
-          <h2>Athletics and service</h2>
+          <h2>Backcountry, athletics, and service</h2>
           {
             activities.map((a) => (
               <div class="edu">
@@ -107,6 +110,7 @@ import { linkFisher } from '../lib/people';
 
         <section>
           <h2>Toolbox</h2>
+          <p class="note">Most of my work is built with open-source tools, and most of my own tools are open source on <a href={profile.github}>GitHub</a>.</p>
           {
             toolbox.map((t) => (
               <div class="tool">
@@ -230,17 +234,6 @@ import { linkFisher } from '../lib/people';
     flex-direction: column;
     gap: 2.5rem;
   }
-  .role {
-    margin: -0.4rem 0 1rem;
-    padding-left: 0.85rem;
-    border-left: 2px solid var(--accent);
-    font-size: 0.9rem;
-  }
-  .role span {
-    display: block;
-    color: var(--muted);
-    margin-top: 0.15rem;
-  }
   .edu p {
     margin: 0 0 1rem;
     color: var(--muted);
@@ -256,6 +249,11 @@ import { linkFisher } from '../lib/people';
     text-transform: uppercase;
     color: var(--muted);
     margin: 1rem 0 0.5rem;
+  }
+  .note {
+    margin: -0.5rem 0 1.25rem;
+    color: var(--muted);
+    font-size: 0.93rem;
   }
   .tool:first-of-type .sub {
     margin-top: 0;

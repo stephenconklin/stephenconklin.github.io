@@ -171,13 +171,8 @@ export const education = [
   },
 ];
 
-// Backcountry travel, athletics, and service, shown under Education on the About page.
+// Athletics, service, and backcountry experience, shown under Education on the About page.
 export const activities = [
-  {
-    what: 'Backcountry travel',
-    where: 'NOLS Wind River and Outward Bound Allagash courses (student)',
-    detail: 'Multi-day river expeditions, including the Grand Canyon, plus mountaineering, Class V whitewater, and coastal and offshore sailing',
-  },
   {
     what: 'U.S. National Team, Whitewater Slalom',
     where: 'C-1: 1995, 1998 – 2000',
@@ -186,6 +181,11 @@ export const activities = [
   {
     what: 'Athlete Representative',
     where: 'USA Canoe/Kayak board',
+  },
+  {
+    what: 'Backcountry and offshore experience',
+    where: 'NOLS and Outward Bound course graduate',
+    detail: 'Multi-day river expeditions, offshore sailing, climbing, and mountaineering',
   },
 ];
 
